@@ -55,8 +55,7 @@ __[Dmitry Pasechnyuk-Vilensky](https://scholar.google.com/citations?user=yUfa6X8
 __[Samuel Talkington](https://samueltalkington.com/)__  
 *Georgia Tech, Spring ’25–Summer ’26* (informally; PhD advisor: [Dan Molzahn](https://molzahn.github.io/))  
 I also served on Sam’s dissertation committee.  
-Now: Postdoctoral fellow at Harvard with [Le Xie](https://xielab.seas.harvard.edu/le-xie/).  
-Joining the University of Michigan in Fall ’27 as a tenure-track assistant professor.
+Now: Postdoc at Harvard with [Le Xie](https://xielab.seas.harvard.edu/le-xie/). Fall ’27: Tenure-track Asst. Prof., University of Michigan.
 
 * Efficient Network Reconfiguration by Randomized Switching
   [[arXiv]](https://arxiv.org/abs/2510.24458)
@@ -68,9 +67,11 @@ Joining the University of Michigan in Fall ’27 as a tenure-track assistant pro
 ## Past junior collaborators & mentees ##
 {: #past-junior-collaborators}
 
-__[Cameron Khanpour](https://khanpour.com/)__ and __[Daniel Turizo](https://scholar.google.com/citations?user=oo5uNwgAAAAJ)__  
-*Georgia Tech, 2025–26* (PhD advisor: [Dan Molzahn](https://molzahn.github.io/))  
-I advised Cameron and Daniel on one math project each. Daniel worked on hard-threshold pseudo-self-concordant barriers. I also serve on Cameron’s dissertation committee.  
+__[Cameron Khanpour](https://khanpour.com/)__  
+*Georgia Tech, Spring ’25–Summer ’26* (PhD advisor: [Dan Molzahn](https://molzahn.github.io/))  
+__[Daniel Turizo](https://scholar.google.com/citations?user=oo5uNwgAAAAJ)__  
+*Georgia Tech, Fall ’25–Fall ’26* (PhD advisor: [Dan Molzahn](https://molzahn.github.io/))  
+I advised each on a separate math project. I also serve on Cameron’s dissertation committee.  
 Now: Cameron is a PhD candidate at Georgia Tech and Daniel is an engineer at SimpleRose.
 
 * Admittance Matrix Concentration Inequalities for Understanding Uncertain Power Networks
@@ -93,7 +94,7 @@ I mentored Jiayang on the peak amplitude conjecture.
 Now: XPeng.
 
 __[Rémi Jézéquel](https://dblp.org/pid/236/5813.html)__  
-*Inria Paris, 2021–22* (remotely; PhD advisors: [Pierre Gaillard](https://pierre-gaillard.github.io/) and [Alessandro Rudi](https://www.di.ens.fr/~rudi/))  
+*Inria Paris, Spring ’21–Fall ’22* (remotely; PhD advisors: [Pierre Gaillard](https://pierre-gaillard.github.io/) and [Alessandro Rudi](https://www.di.ens.fr/~rudi/))  
 Now: Research scientist at Capital Fund Management.
 
 * Efficient and Near-Optimal Online Portfolio Selection
