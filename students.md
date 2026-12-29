@@ -4,29 +4,37 @@ title: Students
 permalink: /students
 ---
 
-## Current students ##
+## Students ##
 
-__[Jacob M. Aguirre](https://www.jacobaguirre.com/)__
+__[Jacob M. Aguirre](https://www.jacobaguirre.com/)__  
+Since Fall ’25 (coadvised by Renato Monteiro and Anton Kleywegt)
 
-* [Optimal Acceleration under Logarithmic-Barrier Smoothness](/papers#logarithmic-barrier) (to be posted)
-* [Robust D-Optimal Design for Generalized Linear Models: Convex-Concave Structure and Efficient Algorithms](/papers#robust-design)
+* Optimal Acceleration under Logarithmic-Barrier Smoothness _(TBA)_
+* Robust D-Optimal Design for Generalized Linear Models: Convex-Concave Structure and Efficient Algorithms
   [[slides]](https://www.jacobaguirre.com/assets/talks/robust-doptimal-2026.pdf)
 * Entropy-Smooth Convex Optimization Cannot Be Accelerated
   [[arXiv]](https://arxiv.org/abs/2607.27476)
   [[slides]](https://www.jacobaguirre.com/assets/talks/entropy-isye-2026.pdf)
 
-__[Ehsan Asadollahi](https://ehsanasadollahi.com/)__
+__[Ehsan Asadollahi](https://ehsanasadollahi.com/)__  
+Since Spring ’26 (coadvised by Matthew Hale)
 
 * Universal Designs: Optimal Algorithms for Online D-Optimal Design of Experiments
   [[arXiv]](https://arxiv.org/pdf/2612.44108)
   [[slides]](assets/slides/asadollahi-universal-design.pdf)
+  [[visuals]](https://ehsanasadollahi.com/#publications)
 
 __Vinayak Dutta__  
-We study the monotonicity of ratios of Schur polynomials.
+Since Fall ’25. We study the monotonicity of ratios of Schur polynomials.
 
-## Former students I co-advised informally ##
+__[Dmitry Pasechnyuk-Vilensky](https://dmivilensky.ru/)__  
+Since Spring ’26 (informal coadvising)
 
-__[Samuel Talkington](https://samueltalkington.com/)__
+* Structure-Blind Deconvolution via Convex Optimization _(TBA)_
+
+__[Samuel Talkington](https://samueltalkington.com/)__  
+Spring ’25–Summer ’26 (informally coadvised with Dan Molzahn, his principal advisor)  
+Sam is now a postdoctoral fellow at Harvard. In Fall ’27, he will join the University of Michigan as a tenure-track assistant professor of electrical and computer engineering.
 
 * Admittance Matrix Concentration Inequalities for Understanding Uncertain Power Networks
   [[arXiv]](https://arxiv.org/abs/2510.17798)
@@ -34,24 +42,31 @@ __[Samuel Talkington](https://samueltalkington.com/)__
 * Efficient Network Reconfiguration by Randomized Switching
   [[arXiv]](https://arxiv.org/abs/2510.24458)
 
-__[Dmitry Pasechnyuk-Vilensky](https://dmivilensky.ru/)__
+## Past junior collaborators ##
 
-* [Structure-Blind Deconvolution via Convex Optimization](/papers#deconvolution)
-
-## Junior collaborators during my postdocs ##
-
-__[Dmitry Babichev](https://flykiller.github.io/about/)__
-
-* Efficient Primal-Dual Algorithms for Large-Scale Multiclass Classification
-  [[arXiv]](https://arxiv.org/abs/1902.03755)
-
-__[Rémi Jézéquel](https://dblp.org/pid/236/5813.html)__
+__[Rémi Jézéquel](https://dblp.org/pid/236/5813.html)__ (now a research scientist at Capital Fund Management)
 
 * Efficient and Near-Optimal Online Portfolio Selection
   [[paper]](https://doi.org/10.1287/moor.2023.0175)
   [[arXiv]](https://arxiv.org/abs/2209.13932)
 
-__[Babak Barazandeh](https://sites.google.com/view/babak-barazandeh)__
+__[Babak Barazandeh](https://sites.google.com/view/babak-barazandeh)__ (now a staff machine learning engineer at Cribl)
 
 * Nonconvex-Nonconcave Min-Max Optimization with a Small Maximization Domain
   [[arXiv]](https://arxiv.org/abs/2110.03950)
+
+__[Radu-Alexandru Dragomir](https://radualexandrudragomir.github.io/)__ (now an assistant professor at Télécom Paris)
+
+* Computer-Aided Analyses of Entropic-Smooth Minimization Methods
+  [[PhD thesis, Chapter 5]](https://radualexandrudragomir.github.io/papers/thesis_dragomir.pdf#page=86)
+
+__[Andrew Lowy](https://sites.google.com/view/andrewlowy/home)__ (now a tenure-track faculty member at CISPA)
+
+* Efficient Search of First-Order Nash Equilibria in Nonconvex-Concave Smooth Min-Max Problems
+  [[paper]](https://doi.org/10.1137/20M1337600)
+  [[arXiv]](https://arxiv.org/abs/2002.07919)
+
+__[Dmitry Babichev](https://flykiller.github.io/about/)__ (now a lead researcher in machine learning at Huawei)
+
+* Efficient Primal-Dual Algorithms for Large-Scale Multiclass Classification
+  [[arXiv]](https://arxiv.org/abs/1902.03755)

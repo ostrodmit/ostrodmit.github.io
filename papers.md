@@ -15,7 +15,7 @@ Ehsan Asadollahi, Dmitrii M. Ostrovskii
 
 __Optimal Acceleration under Logarithmic-Barrier Smoothness__  
 Jacob M. Aguirre, Dmitrii M. Ostrovskii  
-_To be posted_
+_TBA_
 {: #logarithmic-barrier}
 
 
@@ -26,7 +26,8 @@ Jacob M. Aguirre, Dmitrii M. Ostrovskii
 
 
 __Structure-Blind Deconvolution via Convex Optimization__  
-Dmitry Pasechnyuk-Vilensky, Dmitrii M. Ostrovskii, Anatoli Juditsky
+Dmitry Pasechnyuk-Vilensky, Dmitrii M. Ostrovskii, Anatoli Juditsky  
+_TBA_
 {: #deconvolution}
 
 
@@ -124,7 +125,7 @@ Springer Proceedings in Mathematics & Statistics, 2023
 
 __Bandit PCA with Minimax Optimal Regret__  
 Moïse Blanchard, Dmitrii Ostrovskii, Aadirupa Saha  
-_SODA 2027_ (to appear)  
+_SODA 2027_  
 [[arXiv]](https://arxiv.org/abs/2607.10936)
 
 
@@ -137,7 +138,7 @@ _PowerUp 2026_
 
 __On the Kuruklis Trinomial Difference Equation__  
 Pavel Shcherbakov, Dmitrii Ostrovskii, Sergei Parsegov  
-_SUMMA 2025_, pp. 479-483  
+_SUMMA 2025_  
 [[paper]](https://doi.org/10.1109/SUMMA68668.2025.11302332)
 
 
