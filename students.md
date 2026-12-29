@@ -7,7 +7,7 @@ permalink: /students
 ## Students ##
 
 __[Jacob M. Aguirre](https://www.jacobaguirre.com/)__  
-Since Fall ’25 (coadvised by Renato Monteiro and Anton Kleywegt)
+Since Fall ’25 (with Renato Monteiro and Anton Kleywegt)
 
 * Optimal Acceleration under Logarithmic-Barrier Smoothness _(TBA)_
 * Robust D-Optimal Design for Generalized Linear Models: Convex-Concave Structure and Efficient Algorithms
@@ -17,7 +17,7 @@ Since Fall ’25 (coadvised by Renato Monteiro and Anton Kleywegt)
   [[slides]](https://www.jacobaguirre.com/assets/talks/entropy-isye-2026.pdf)
 
 __[Ehsan Asadollahi](https://ehsanasadollahi.com/)__  
-Since Spring ’26 (coadvised by Matthew Hale)
+Since Spring ’26 (with Matthew Hale)
 
 * Universal Designs: Optimal Algorithms for Online D-Optimal Design of Experiments
   [[arXiv]](https://arxiv.org/pdf/2612.44108)
@@ -25,7 +25,10 @@ Since Spring ’26 (coadvised by Matthew Hale)
   [[visuals]](https://ehsanasadollahi.com/#publications)
 
 __Vinayak Dutta__  
-Since Fall ’25. We study the monotonicity of ratios of Schur polynomials.
+Since Fall ’25 (with Moïse Blanchard)
+
+* Sharp Reverse Hadamard Inequalities for Hankel Moment Matrices _(TBA)_
+* Bandit-PCA with Oblivious Adversaries _(TBA)_
 
 __[Dmitry Pasechnyuk-Vilensky](https://dmivilensky.ru/)__  
 Since Spring ’26 (informal coadvising)

@@ -13,6 +13,12 @@ Ehsan Asadollahi, Dmitrii M. Ostrovskii
 [[slides]](assets/slides/asadollahi-universal-design.pdf)
 
 
+__Sharp Reverse Hadamard Inequalities for Hankel Moment Matrices__  
+Vinayak Dutta, Dmitrii M. Ostrovskii  
+_TBA_
+{: #hankel-moment-matrices}
+
+
 __Optimal Acceleration under Logarithmic-Barrier Smoothness__  
 Jacob M. Aguirre, Dmitrii M. Ostrovskii  
 _TBA_
