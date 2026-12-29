@@ -1,6 +1,6 @@
 ---
 layout: page
-title: PhD students
+title: Group
 permalink: /students
 ---
 
@@ -31,15 +31,15 @@ Since Fall ’25
 * Sharp Reverse Hadamard Inequalities for Hankel Moment Matrices _(TBA)_
 * Bandit-PCA with Oblivious Adversaries (with [Moïse Blanchard](https://moiseb.github.io/)) _(TBA)_
 
-__[Dmitry Pasechnyuk-Vilensky](https://dmivilensky.ru/)__  
-Since Spring ’26 (informally, with [Anatoli Juditsky](https://sites.google.com/view/anatoli-juditsky/home) and [Martin Takáč](https://mtakac.com/))
+__[Dmitry Pasechnyuk-Vilensky](https://scholar.google.com/citations?user=yUfa6X8AAAAJ)__  
+Since Spring ’26 (informally; PhD advisors: [Anatoli Juditsky](https://sites.google.com/view/anatoli-juditsky/home) and [Martin Takáč](https://mtakac.com/))
 
 * Structure-Blind Deconvolution via Convex Optimization _(TBA)_
 
 __[Samuel Talkington](https://samueltalkington.com/)__  
-Spring ’25–Summer ’26 (informally, with [Dan Molzahn](https://molzahn.github.io/), his PhD advisor)  
+Spring ’25–Summer ’26 (informally; PhD advisor: [Dan Molzahn](https://molzahn.github.io/))  
 I also served on Sam’s dissertation committee.  
-Postdoc at Harvard with [Le Xie](https://xielab.seas.harvard.edu/le-xie/). Joining the University of Michigan as a TT Assistant Prof.
+Postdoc at Harvard with [Le Xie](https://xielab.seas.harvard.edu/le-xie/). Joining UMich in Fall ’27 as a TT Assistant Prof.
 
 * Efficient Network Reconfiguration by Randomized Switching
   [[arXiv]](https://arxiv.org/abs/2510.24458)
@@ -71,7 +71,7 @@ Now a staff machine learning engineer at Cribl.
 * Nonconvex-Nonconcave Min-Max Optimization with a Small Maximization Domain
   [[arXiv]](https://arxiv.org/abs/2110.03950)
 
-__[Radu-Alexandru Dragomir](https://radualexandrudragomir.github.io/)__ (advised by [Jérôme Bolte](https://bolte.perso.math.cnrs.fr/) and [Alexandre d’Aspremont](https://www.di.ens.fr/~aspremon/))  
+__[Radu-Alexandru Dragomir](https://radualexandrudragomir.github.io/)__ (advised by [Jérôme Bolte](https://scholar.google.com/citations?user=Re1SrTkAAAAJ) and [Alexandre d’Aspremont](https://www.di.ens.fr/~aspremon/))  
 Now an assistant professor at Télécom Paris.
 
 * Computer-Aided Analyses of Entropic-Smooth Minimization Methods
