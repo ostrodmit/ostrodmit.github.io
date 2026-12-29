@@ -39,7 +39,7 @@ Since Spring ’26 (informally; PhD advisors: [Anatoli Juditsky](https://sites.g
 __[Samuel Talkington](https://samueltalkington.com/)__  
 Spring ’25–Summer ’26 (informally; PhD advisor: [Dan Molzahn](https://molzahn.github.io/))  
 I also served on Sam’s dissertation committee.  
-Postdoctoral fellow at Harvard with [Le Xie](https://xielab.seas.harvard.edu/le-xie/).  
+Now: Postdoctoral fellow at Harvard with [Le Xie](https://xielab.seas.harvard.edu/le-xie/).  
 Joining the University of Michigan in Fall ’27 as a tenure-track assistant professor.
 
 * Efficient Network Reconfiguration by Randomized Switching
@@ -53,7 +53,7 @@ Joining the University of Michigan in Fall ’27 as a tenure-track assistant pro
 {: #past-junior-collaborators}
 
 __[Cameron Khanpour](https://khanpour.com/)__ and __[Daniel Turizo](https://scholar.google.com/citations?user=oo5uNwgAAAAJ)__ (PhD advisor: [Dan Molzahn](https://molzahn.github.io/))  
-I serve on Cameron’s dissertation committee and advised Daniel on hard-threshold pseudo-self-concordant barriers.  
+I advised Cameron and Daniel on one math project each. Daniel worked on hard-threshold pseudo-self-concordant barriers. I also serve on Cameron’s dissertation committee.  
 Now: Cameron is a PhD candidate at Georgia Tech and Daniel is an engineer at SimpleRose.
 
 * Admittance Matrix Concentration Inequalities for Understanding Uncertain Power Networks
@@ -65,7 +65,7 @@ REU student at Georgia Tech, Summer ’24.
 
 __[Guanghui Wang](https://guanghui-wang-gatech.github.io/)__ (PhD advisors: [Jacob Abernethy](https://jakeabernethy.github.io/) and [Vidya Muthukumar](https://vmuthukumar.ece.gatech.edu/))  
 __[Zihao Hu](https://zihaohu.github.io/)__ (PhD advisor: [Jacob Abernethy](https://jakeabernethy.github.io/))  
-We worked on online portfolio selection in Fall ’23. Guanghui and I continued in 2024.  
+We studied online portfolio selection in Fall ’23. Guanghui and I continued in Spring ’24.  
 Now: Guanghui is a PhD student at Georgia Tech and Zihao is a research assistant professor at HKUST.
 
 __[Jiayang Wang](https://scholar.google.com/citations?user=0t8F7lsAAAAJ)__ (PhD advisor: [Justin Haldar](https://mr.usc.edu/))  
