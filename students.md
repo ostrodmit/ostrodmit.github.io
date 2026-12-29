@@ -7,7 +7,7 @@ permalink: /students
 ## Students ##
 
 __[Jacob M. Aguirre](https://www.jacobaguirre.com/)__  
-Since Fall ’25 (with [Renato Monteiro](https://www.isye.gatech.edu/users/renato-monteiro) and [Anton Kleywegt](https://www.isye.gatech.edu/users/anton-kleywegt))
+Since Fall ’25 (with [Renato Monteiro](https://www.isye.gatech.edu/users/renato-monteiro) and [Anton Kleywegt](https://sites.gatech.edu/anton-kleywegt/))
 
 * Optimal Acceleration under Logarithmic-Barrier Smoothness _(TBA)_
 * Robust D-Optimal Design for Generalized Linear Models: Convex-Concave Structure and Efficient Algorithms
