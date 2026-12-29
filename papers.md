@@ -10,7 +10,7 @@ permalink: /papers
 __Universal Designs: Optimal Algorithms for Online D-Optimal Design of Experiments__  
 Ehsan Asadollahi, Dmitrii M. Ostrovskii  
 [[arXiv]](https://arxiv.org/pdf/2612.44108)
-[[slides (PPTX)]](assets/slides/asadollahi-universal-design.pptx)
+[[slides]](assets/slides/asadollahi-universal-design.pdf)
 
 
 __Optimal Acceleration under Logarithmic-Barrier Smoothness__  

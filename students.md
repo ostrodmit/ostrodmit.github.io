@@ -19,7 +19,7 @@ __[Ehsan Asadollahi](https://ehsanasadollahi.com/)__
 
 * Universal Designs: Optimal Algorithms for Online D-Optimal Design of Experiments
   [[arXiv]](https://arxiv.org/pdf/2612.44108)
-  [[slides (PPTX)]](assets/slides/asadollahi-universal-design.pptx)
+  [[slides]](assets/slides/asadollahi-universal-design.pdf)
 
 __Vinayak Dutta__  
 We study the monotonicity of ratios of Schur polynomials.

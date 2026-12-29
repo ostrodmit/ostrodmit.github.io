@@ -7,7 +7,7 @@ permalink: /talks
 __Universal Design: Optimal Algorithms for Online D-Optimal Experiment Design__  
 Presented by [Ehsan Asadollahi](https://ehsanasadollahi.com/)  
 12/2026: Georgia Tech, [Stochastics Seminar](https://math.gatech.edu/seminars-colloquia/series/stochastics-seminar/ehsan-asadollahi-20261203)  
-[[slides (PPTX)]](assets/slides/asadollahi-universal-design.pptx)
+[[slides]](assets/slides/asadollahi-universal-design.pdf)
 [[geometry]](https://ehsanasadollahi.com/universal-design/)
 [[confidence ellipsoid]](https://ehsanasadollahi.com/confidence-ellipsoid/)
 [[Gibbsian predictor]](https://ehsanasadollahi.com/gibbsian-predictor/)
