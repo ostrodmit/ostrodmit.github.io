@@ -51,40 +51,40 @@ Postdoc at Harvard with [Le Xie](https://xielab.seas.harvard.edu/le-xie/). Joini
 ## Past junior collaborators & mentees ##
 {: #past-junior-collaborators}
 
-__[Cameron Khanpour](https://khanpour.com/)__ and __[Daniel Turizo](https://scholar.google.com/citations?user=oo5uNwgAAAAJ)__ (both advised by [Dan Molzahn](https://molzahn.github.io/))  
+__[Cameron Khanpour](https://khanpour.com/)__ and __[Daniel Turizo](https://scholar.google.com/citations?user=oo5uNwgAAAAJ)__ (PhD advisor: [Dan Molzahn](https://molzahn.github.io/))  
 Cameron is a PhD candidate at Georgia Tech, where I serve on his dissertation committee. Daniel is now an engineer at SimpleRose.
 
 * Admittance Matrix Concentration Inequalities for Understanding Uncertain Power Networks
   [[arXiv]](https://arxiv.org/abs/2510.17798)
   [[slides]](https://samueltalkington.com/talks/Concentration_PowerUp_2026.pdf)
 
-__[Rémi Jézéquel](https://dblp.org/pid/236/5813.html)__ (advised by [Pierre Gaillard](https://pierre-gaillard.github.io/) and [Alessandro Rudi](https://www.di.ens.fr/~rudi/))  
+__[Rémi Jézéquel](https://dblp.org/pid/236/5813.html)__ (PhD advisors: [Pierre Gaillard](https://pierre-gaillard.github.io/) and [Alessandro Rudi](https://www.di.ens.fr/~rudi/))  
 Now a research scientist at Capital Fund Management.
 
 * Efficient and Near-Optimal Online Portfolio Selection
   [[paper]](https://doi.org/10.1287/moor.2023.0175)
   [[arXiv]](https://arxiv.org/abs/2209.13932)
 
-__[Babak Barazandeh](https://sites.google.com/view/babak-barazandeh)__ (advised by [Meisam Razaviyayn](https://meisamr.github.io/))  
+__[Babak Barazandeh](https://sites.google.com/view/babak-barazandeh)__ (PhD advisor: [Meisam Razaviyayn](https://meisamr.github.io/))  
 Now a staff machine learning engineer at Cribl.
 
 * Nonconvex-Nonconcave Min-Max Optimization with a Small Maximization Domain
   [[arXiv]](https://arxiv.org/abs/2110.03950)
 
-__[Radu-Alexandru Dragomir](https://radualexandrudragomir.github.io/)__ (advised by [Jérôme Bolte](https://scholar.google.com/citations?user=Re1SrTkAAAAJ) and [Alexandre d’Aspremont](https://www.di.ens.fr/~aspremon/))  
+__[Radu-Alexandru Dragomir](https://radualexandrudragomir.github.io/)__ (PhD advisors: [Jérôme Bolte](https://scholar.google.com/citations?user=Re1SrTkAAAAJ) and [Alexandre d’Aspremont](https://www.di.ens.fr/~aspremon/))  
 Now an assistant professor at Télécom Paris.
 
 * Computer-Aided Analyses of Entropic-Smooth Minimization Methods
   [[PhD thesis, Chapter 5]](https://radualexandrudragomir.github.io/papers/thesis_dragomir.pdf#page=86)
 
-__[Andrew Lowy](https://sites.google.com/view/andrewlowy/home)__ (advised by [Meisam Razaviyayn](https://meisamr.github.io/))  
+__[Andrew Lowy](https://sites.google.com/view/andrewlowy/home)__ (PhD advisor: [Meisam Razaviyayn](https://meisamr.github.io/))  
 Now a tenure-track faculty member at CISPA.
 
 * Efficient Search of First-Order Nash Equilibria in Nonconvex-Concave Smooth Min-Max Problems
   [[paper]](https://doi.org/10.1137/20M1337600)
   [[arXiv]](https://arxiv.org/abs/2002.07919)
 
-__[Dmitry Babichev](https://flykiller.github.io/about/)__ (advised by [Francis Bach](https://www.di.ens.fr/~fbach/))  
+__[Dmitry Babichev](https://flykiller.github.io/about/)__ (PhD advisor: [Francis Bach](https://www.di.ens.fr/~fbach/))  
 Now a lead researcher in machine learning at Huawei.
 
 * Efficient Primal-Dual Algorithms for Large-Scale Multiclass Classification
