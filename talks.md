@@ -4,11 +4,11 @@ title: Talks
 permalink: /talks
 ---
   
-__From universal portfolios to universal designs__  
+__From Universal Portfolios to Universal Designs__  
 by [Ehsan Asadollahi](https://ehsanasadollahi.com/)  
 12/2026: Georgia Tech, [Stochastics Seminar](https://math.gatech.edu/seminars-colloquia/series/stochastics-seminar/ehsan-asadollahi-20261203)  
 [[slides]](assets/slides/asadollahi-universal-design.pdf)
-[[visuals]](https://ehsanasadollahi.com/#publications)
+[[demos]](https://ehsanasadollahi.com/#publications)
 
 
 __Entropy-Smooth Convex Optimization Cannot Be Accelerated__  
@@ -18,7 +18,7 @@ by [Jacob M. Aguirre](https://www.jacobaguirre.com/)
 [[slides]](https://www.jacobaguirre.com/assets/talks/entropy-isye-2026.pdf)
 
 
-__Minimax D-Optimal designs in generalized linear models: Nonasymptotic theory and efficient algorithms__  
+__Minimax D-Optimal Designs in Generalized Linear Models: Nonasymptotic Theory and Efficient Algorithms__  
 by [Jacob M. Aguirre](https://www.jacobaguirre.com/)  
 04/2026: Georgia Tech, ISyE PhD Student Seminar  
 04/2026: Georgia Tech, [Stochastics Seminar](https://math.gatech.edu/seminars-colloquia/series/stochastics-seminar/jacob-aguirre-20260409)  
@@ -82,12 +82,12 @@ __An Overview of Minimax Optimization__
 [[slides]](assets/slides/slides-minimax-GATech.pdf)  
 
 
-__Recent Advances in Nonconvex-[Non]Сoncave Min-Max Optimization__  
+__Recent Advances in Nonconvex-[Non]Concave Min-Max Optimization__  
 02/2022: Johns Hopkins University, AMS seminar  
 [[slides]](assets/slides/slides-min-max.pdf)  
 
 
-__On Fast Rates in Empirical Risk Minimization Beyond Least-Squares__  
+__On Fast Rates in Empirical Risk Minimization beyond Least-Squares__  
 05/2021: Ecole Polytechnique, Paris  
 09/2019: University of Southern California, Los Angeles  
 [[slides]](assets/slides/USC-Epstein-seminar-handout.pdf)  
@@ -110,7 +110,7 @@ __Finite-Sample Analysis of M-Estimators Using Self-Concordance__
 [[slides]](/assets/slides/selfconc-CWI-workshop-slides.pdf)
  
  
- __Efficient First-order Algorithms for Adaptive Signal Denoising__  
+ __Efficient First-Order Algorithms for Adaptive Signal Denoising__  
 07/2018: ICML 2018, Stockholm  
 [[slides]](assets/slides/algorec-icml18_back.pdf) 
 [[video]](https://www.youtube.com/watch?v=ObTNWzgemOs&t=6360s)
