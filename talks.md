@@ -4,6 +4,30 @@ title: Talks
 permalink: /talks
 ---
   
+__Universal Design: Optimal Algorithms for Online D-Optimal Experiment Design__  
+Presented by [Ehsan Asadollahi](https://ehsanasadollahi.com/)  
+12/2026: Georgia Tech, [Stochastics Seminar](https://math.gatech.edu/seminars-colloquia/series/stochastics-seminar/ehsan-asadollahi-20261203)  
+[[slides (PPTX)]](assets/slides/asadollahi-universal-design.pptx)
+[[geometry]](https://ehsanasadollahi.com/universal-design/)
+[[confidence ellipsoid]](https://ehsanasadollahi.com/confidence-ellipsoid/)
+[[Gibbsian predictor]](https://ehsanasadollahi.com/gibbsian-predictor/)
+[[lower bound]](https://ehsanasadollahi.com/lower-bound-adversary/)
+
+
+__Entropy-Smooth Convex Optimization Cannot Be Accelerated__  
+Presented by [Jacob M. Aguirre](https://www.jacobaguirre.com/)  
+10/2026: Georgia Tech, ISyE TACOS Seminar  
+10/2026: Georgia Tech, [ISyE Student Seminar](https://www.isye.gatech.edu/events/calendar/day/2026/10/14/13437)  
+[[slides]](https://www.jacobaguirre.com/assets/talks/entropy-isye-2026.pdf)
+
+
+__Robust D-Optimal Design for Generalized Linear Models: Convex-Concave Structure and Efficient Algorithms__  
+Presented by [Jacob M. Aguirre](https://www.jacobaguirre.com/)  
+04/2026: Georgia Tech, ISyE PhD Student Seminar  
+04/2026: Georgia Tech, [Stochastics Seminar](https://math.gatech.edu/seminars-colloquia/series/stochastics-seminar/jacob-aguirre-20260409)  
+[[slides]](https://www.jacobaguirre.com/assets/talks/robust-doptimal-2026.pdf)
+
+
 __Maximization of Recurrent Sequences, Schur Positivity, and Derivative Bounds in Lagrange Interpolation__  
 01/2026: Georgia Tech -- Analysis Seminar  
 [[slides]](assets/slides/slides-peak.pdf)  

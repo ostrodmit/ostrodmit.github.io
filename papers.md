@@ -7,6 +7,33 @@ permalink: /papers
 ## Preprints ##  
   
   
+__Universal Designs: Optimal Algorithms for Online D-Optimal Design of Experiments__  
+Ehsan Asadollahi, Dmitrii M. Ostrovskii  
+[[arXiv]](https://arxiv.org/pdf/2612.44108)
+[[slides (PPTX)]](assets/slides/asadollahi-universal-design.pptx)
+
+
+__Optimal Acceleration under Logarithmic-Barrier Smoothness__  
+Jacob M. Aguirre, Dmitrii M. Ostrovskii  
+_To be posted_
+
+
+__Robust D-Optimal Design for Generalized Linear Models: Convex-Concave Structure and Efficient Algorithms__  
+Jacob M. Aguirre, Dmitrii M. Ostrovskii  
+[[slides]](https://www.jacobaguirre.com/assets/talks/robust-doptimal-2026.pdf)
+
+
+__Entropy-Smooth Convex Optimization Cannot Be Accelerated__  
+Jacob M. Aguirre, Dmitrii M. Ostrovskii  
+[[arXiv]](https://arxiv.org/abs/2607.27476)
+[[slides]](https://www.jacobaguirre.com/assets/talks/entropy-isye-2026.pdf)
+
+
+__Efficient Network Reconfiguration by Randomized Switching__  
+Samuel Talkington, Dmitrii M. Ostrovskii, Daniel K. Molzahn  
+[[arXiv]](https://arxiv.org/abs/2510.24458)
+
+
 __Amplitude Maximization in Stable Systems, Schur Positivity, and Some Conjectures on Polynomial Interpolation__  
 Dmitrii M. Ostrovskii, Pavel S. Shcherbakov    
 [[arXiv]](https://arxiv.org/abs/2508.13554) 
@@ -45,7 +72,7 @@ Dmitry Babichev, Dmitrii M. Ostrovskii, Francis Bach
 
 __Efficient and Near-Optimal Online Portfolio Selection__  
 Rémi Jézéquel, Dmitrii M. Ostrovskii, Pierre Gaillard  
-_Mathematics of Operations Research_, 2025 (to appear)  
+_Mathematics of Operations Research_, 51(2):1350-1384, 2026  
 [[paper]](https://pubsonline.informs.org/doi/10.1287/moor.2023.0175)
 [[arXiv]](https://arxiv.org/abs/2209.13932) 
 [[slides]](assets/slides/slides-portfolio.pdf) 
@@ -86,6 +113,25 @@ Springer Proceedings in Mathematics & Statistics, 2023
 
 
 ## Conference papers ##  
+
+
+__Bandit PCA with Minimax Optimal Regret__  
+Moïse Blanchard, Dmitrii Ostrovskii, Aadirupa Saha  
+_SODA 2027_ (to appear)  
+[[arXiv]](https://arxiv.org/abs/2607.10936)
+
+
+__Admittance Matrix Concentration Inequalities for Understanding Uncertain Power Networks__  
+Samuel Talkington, Cameron Khanpour, Rahul K. Gupta, Sergio A. Dorado-Rojas, Daniel Turizo, Hyeongon Park, Dmitrii M. Ostrovskii, Daniel K. Molzahn  
+_PowerUp 2026_  
+[[arXiv]](https://arxiv.org/abs/2510.17798)
+[[slides]](https://samueltalkington.com/talks/Concentration_PowerUp_2026.pdf)
+
+
+__On the Kuruklis Trinomial Difference Equation__  
+Pavel Shcherbakov, Dmitrii Ostrovskii, Sergei Parsegov  
+_SUMMA 2025_, pp. 479-483  
+[[paper]](https://doi.org/10.1109/SUMMA68668.2025.11302332)
 
 
 __Affine Invariant Covariance Estimation for Heavy-Tailed Distributions__  
