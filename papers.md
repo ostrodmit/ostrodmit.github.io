@@ -16,11 +16,18 @@ Ehsan Asadollahi, Dmitrii M. Ostrovskii
 __Optimal Acceleration under Logarithmic-Barrier Smoothness__  
 Jacob M. Aguirre, Dmitrii M. Ostrovskii  
 _To be posted_
+{: #logarithmic-barrier}
 
 
 __Robust D-Optimal Design for Generalized Linear Models: Convex-Concave Structure and Efficient Algorithms__  
 Jacob M. Aguirre, Dmitrii M. Ostrovskii  
 [[slides]](https://www.jacobaguirre.com/assets/talks/robust-doptimal-2026.pdf)
+{: #robust-design}
+
+
+__Structure-Blind Deconvolution via Convex Optimization__  
+Dmitry Pasechnyuk-Vilensky, Dmitrii M. Ostrovskii, Anatoli Juditsky
+{: #deconvolution}
 
 
 __Entropy-Smooth Convex Optimization Cannot Be Accelerated__  

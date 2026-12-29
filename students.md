@@ -8,8 +8,8 @@ permalink: /students
 
 __[Jacob M. Aguirre](https://www.jacobaguirre.com/)__
 
-* Optimal Acceleration under Logarithmic-Barrier Smoothness (to be posted)
-* Robust D-Optimal Design for Generalized Linear Models: Convex-Concave Structure and Efficient Algorithms
+* [Optimal Acceleration under Logarithmic-Barrier Smoothness](/papers#logarithmic-barrier) (to be posted)
+* [Robust D-Optimal Design for Generalized Linear Models: Convex-Concave Structure and Efficient Algorithms](/papers#robust-design)
   [[slides]](https://www.jacobaguirre.com/assets/talks/robust-doptimal-2026.pdf)
 * Entropy-Smooth Convex Optimization Cannot Be Accelerated
   [[arXiv]](https://arxiv.org/abs/2607.27476)
@@ -36,7 +36,7 @@ __[Samuel Talkington](https://samueltalkington.com/)__
 
 __[Dmitry Pasechnyuk-Vilensky](https://dmivilensky.ru/)__
 
-* Structure-Blind Deconvolution via Convex Optimization
+* [Structure-Blind Deconvolution via Convex Optimization](/papers#deconvolution)
 
 ## Junior collaborators during my postdocs ##
 
