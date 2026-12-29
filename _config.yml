@@ -8,9 +8,9 @@ url:         "http://ostrodmit.github.io"
 date_format: "%b %-d, %Y"
 header_pages:
  - research.md
+ - students.md
  - papers.md
  - talks.md
- - students.md
  - teaching.md
 
 # Google services
