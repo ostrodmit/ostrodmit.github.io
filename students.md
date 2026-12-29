@@ -7,7 +7,7 @@ permalink: /students
 ## Students ##
 
 __[Jacob M. Aguirre](https://www.jacobaguirre.com/)__  
-Since Fall ’25 (with Renato Monteiro and Anton Kleywegt)
+Since Fall ’25 (with [Renato Monteiro](https://www.isye.gatech.edu/users/renato-monteiro) and [Anton Kleywegt](https://www.isye.gatech.edu/users/anton-kleywegt))
 
 * Optimal Acceleration under Logarithmic-Barrier Smoothness _(TBA)_
 * Robust D-Optimal Design for Generalized Linear Models: Convex-Concave Structure and Efficient Algorithms
@@ -17,7 +17,7 @@ Since Fall ’25 (with Renato Monteiro and Anton Kleywegt)
   [[slides]](https://www.jacobaguirre.com/assets/talks/entropy-isye-2026.pdf)
 
 __[Ehsan Asadollahi](https://ehsanasadollahi.com/)__  
-Since Spring ’26 (with Matthew Hale)
+Since Spring ’26 (with [Matthew Hale](https://people.research.gatech.edu/matthew-hale))
 
 * Universal Designs: Optimal Algorithms for Online D-Optimal Design of Experiments
   [[arXiv]](https://arxiv.org/pdf/2612.44108)
@@ -25,19 +25,19 @@ Since Spring ’26 (with Matthew Hale)
   [[visuals]](https://ehsanasadollahi.com/#publications)
 
 __Vinayak Dutta__  
-Since Fall ’25 (with Moïse Blanchard)
+Since Fall ’25
 
 * Sharp Reverse Hadamard Inequalities for Hankel Moment Matrices _(TBA)_
-* Bandit-PCA with Oblivious Adversaries _(TBA)_
+* Bandit-PCA with Oblivious Adversaries (with [Moïse Blanchard](https://moiseb.github.io/)) _(TBA)_
 
 __[Dmitry Pasechnyuk-Vilensky](https://dmivilensky.ru/)__  
-Since Spring ’26 (informal coadvising)
+Since Spring ’26 (informally, with [Anatoli Juditsky](https://sites.google.com/view/anatoli-juditsky/home) and [Martin Takáč](https://mtakac.com/))
 
 * Structure-Blind Deconvolution via Convex Optimization _(TBA)_
 
 __[Samuel Talkington](https://samueltalkington.com/)__  
-Spring ’25–Summer ’26 (informally coadvised with Dan Molzahn, his principal advisor)  
-Sam is now a postdoctoral fellow at Harvard. In Fall ’27, he will join the University of Michigan as a tenure-track assistant professor of electrical and computer engineering.
+Spring ’25–Summer ’26 (informal advising on randomized switching with [Dan Molzahn](https://molzahn.github.io/), Sam’s PhD advisor)  
+Postdoc at Harvard with [Le Xie](https://seas.harvard.edu/person/le-xie). Joining the University of Michigan as a TT Assistant Prof.
 
 * Admittance Matrix Concentration Inequalities for Understanding Uncertain Power Networks
   [[arXiv]](https://arxiv.org/abs/2510.17798)
@@ -48,29 +48,41 @@ Sam is now a postdoctoral fellow at Harvard. In Fall ’27, he will join the Uni
 
 ## Past junior collaborators ##
 
-__[Rémi Jézéquel](https://dblp.org/pid/236/5813.html)__ (now a research scientist at Capital Fund Management)
+__[Cameron Khanpour](https://khanpour.com/)__ and __[Daniel Turizo](https://scholar.google.com/citations?user=oo5uNwgAAAAJ)__ (both advised by [Dan Molzahn](https://molzahn.github.io/))  
+Cameron is a PhD candidate at Georgia Tech, where I serve on his dissertation committee. Daniel is now an engineer at SimpleRose.
+
+* Admittance Matrix Concentration Inequalities for Understanding Uncertain Power Networks
+  [[arXiv]](https://arxiv.org/abs/2510.17798)
+  [[slides]](https://samueltalkington.com/talks/Concentration_PowerUp_2026.pdf)
+
+__[Rémi Jézéquel](https://dblp.org/pid/236/5813.html)__ (advised by [Pierre Gaillard](https://pierre-gaillard.github.io/) and [Alessandro Rudi](https://www.di.ens.fr/~rudi/))  
+Now a research scientist at Capital Fund Management.
 
 * Efficient and Near-Optimal Online Portfolio Selection
   [[paper]](https://doi.org/10.1287/moor.2023.0175)
   [[arXiv]](https://arxiv.org/abs/2209.13932)
 
-__[Babak Barazandeh](https://sites.google.com/view/babak-barazandeh)__ (now a staff machine learning engineer at Cribl)
+__[Babak Barazandeh](https://sites.google.com/view/babak-barazandeh)__ (advised by [Meisam Razaviyayn](https://viterbi.usc.edu/directory/faculty/Razaviyayn/Meisam))  
+Now a staff machine learning engineer at Cribl.
 
 * Nonconvex-Nonconcave Min-Max Optimization with a Small Maximization Domain
   [[arXiv]](https://arxiv.org/abs/2110.03950)
 
-__[Radu-Alexandru Dragomir](https://radualexandrudragomir.github.io/)__ (now an assistant professor at Télécom Paris)
+__[Radu-Alexandru Dragomir](https://radualexandrudragomir.github.io/)__ (advised by [Jérôme Bolte](https://www.ut-capitole.fr/accueil/m-jerome-bolte) and [Alexandre d’Aspremont](https://www.di.ens.fr/~aspremon/))  
+Now an assistant professor at Télécom Paris.
 
 * Computer-Aided Analyses of Entropic-Smooth Minimization Methods
   [[PhD thesis, Chapter 5]](https://radualexandrudragomir.github.io/papers/thesis_dragomir.pdf#page=86)
 
-__[Andrew Lowy](https://sites.google.com/view/andrewlowy/home)__ (now a tenure-track faculty member at CISPA)
+__[Andrew Lowy](https://sites.google.com/view/andrewlowy/home)__ (advised by [Meisam Razaviyayn](https://viterbi.usc.edu/directory/faculty/Razaviyayn/Meisam))  
+Now a tenure-track faculty member at CISPA.
 
 * Efficient Search of First-Order Nash Equilibria in Nonconvex-Concave Smooth Min-Max Problems
   [[paper]](https://doi.org/10.1137/20M1337600)
   [[arXiv]](https://arxiv.org/abs/2002.07919)
 
-__[Dmitry Babichev](https://flykiller.github.io/about/)__ (now a lead researcher in machine learning at Huawei)
+__[Dmitry Babichev](https://flykiller.github.io/about/)__ (advised by [Francis Bach](https://www.di.ens.fr/~fbach/))  
+Now a lead researcher in machine learning at Huawei.
 
 * Efficient Primal-Dual Algorithms for Large-Scale Multiclass Classification
   [[arXiv]](https://arxiv.org/abs/1902.03755)
