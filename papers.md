@@ -1,5 +1,6 @@
 ---
 layout: page
+compact: true
 title: Papers
 permalink: /papers
 ---

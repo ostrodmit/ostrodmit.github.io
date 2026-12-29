@@ -1,5 +1,6 @@
 ---
 layout: page
+compact: true
 title: Talks
 permalink: /talks
 ---

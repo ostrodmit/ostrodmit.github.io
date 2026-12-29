@@ -1,5 +1,6 @@
 ---
 layout: page
+compact: true
 title: Group
 permalink: /students
 ---
@@ -7,9 +8,6 @@ permalink: /students
 <style>
 /* Keep each person's publications close to their bio. */
 #students ~ p, #students ~ ul {
-  font-size: max(.9rem, 15px);
-  line-height: 1.55;
-  text-wrap: pretty;
   margin-bottom: .4rem;
 }
 #students ~ p + p, #students ~ ul + p { margin-top: 1.4rem; }
@@ -54,7 +52,7 @@ __[Dmitry Pasechnyuk-Vilensky](https://scholar.google.com/citations?user=yUfa6X8
 
 __[Samuel Talkington](https://samueltalkington.com/)__  
 *Georgia Tech, Spring ’25–Summer ’26* (informally; PhD advisor: [Dan Molzahn](https://molzahn.github.io/))  
-I also served on Sam’s dissertation committee.  
+I advised Sam on randomized switching. I also served on his dissertation committee.  
 Now: Postdoc at Harvard with [Le Xie](https://xielab.seas.harvard.edu/le-xie/). Fall ’27: Tenure-track Asst. Prof., University of Michigan.
 
 * Efficient Network Reconfiguration by Randomized Switching
@@ -78,7 +76,7 @@ Now: Cameron is a PhD candidate at Georgia Tech and Daniel is an engineer at Sim
   [[arXiv]](https://arxiv.org/abs/2510.17798)
   [[slides]](https://samueltalkington.com/talks/Concentration_PowerUp_2026.pdf)
 
-__Michael Zuo__  
+__[Michael Zuo](https://www.linkedin.com/in/mikey-zuo/)__  
 *Georgia Tech, Summer ’24* (REU student)
 
 __[Guanghui Wang](https://guanghui-wang-gatech.github.io/)__  
