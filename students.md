@@ -52,7 +52,7 @@ __[Dmitry Pasechnyuk-Vilensky](https://scholar.google.com/citations?user=yUfa6X8
 
 __[Samuel Talkington](https://samueltalkington.com/)__  
 *Georgia Tech, Spring ’25–Summer ’26* (informally; PhD advisor: [Dan Molzahn](https://molzahn.github.io/))  
-I advised Sam on randomized switching. I also served on his dissertation committee.  
+<span style="letter-spacing: -.012em">I advised Sam on randomized switching and Frank-Wolfe, and served on his dissertation committee.</span>  
 Now: Postdoc at Harvard with [Le Xie](https://xielab.seas.harvard.edu/le-xie/). Fall ’27: Tenure-track Asst. Prof., University of Michigan.
 
 * Efficient Network Reconfiguration by Randomized Switching
@@ -62,7 +62,7 @@ Now: Postdoc at Harvard with [Le Xie](https://xielab.seas.harvard.edu/le-xie/). 
   [[arXiv]](https://arxiv.org/abs/2510.17798)
   [[slides]](https://samueltalkington.com/talks/Concentration_PowerUp_2026.pdf)
 
-## Past junior collaborators & mentees ##
+## Past mentees & junior coauthors ##
 {: #past-junior-collaborators}
 
 __[Cameron Khanpour](https://khanpour.com/)__  
