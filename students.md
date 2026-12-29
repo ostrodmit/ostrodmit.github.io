@@ -93,7 +93,7 @@ I mentored Jiayang on the peak amplitude conjecture.
 Now: XPeng.
 
 __[Rémi Jézéquel](https://dblp.org/pid/236/5813.html)__  
-*Inria Paris* (PhD advisors: [Pierre Gaillard](https://pierre-gaillard.github.io/) and [Alessandro Rudi](https://www.di.ens.fr/~rudi/))  
+*Remotely* (PhD advisors: [Pierre Gaillard](https://pierre-gaillard.github.io/) and [Alessandro Rudi](https://www.di.ens.fr/~rudi/))  
 Now: Research scientist at Capital Fund Management.
 
 * Efficient and Near-Optimal Online Portfolio Selection
@@ -108,7 +108,7 @@ Now: Staff machine learning engineer at Cribl.
   [[arXiv]](https://arxiv.org/abs/2110.03950)
 
 __[Radu-Alexandru Dragomir](https://radualexandrudragomir.github.io/)__  
-*Inria Paris* (PhD advisors: [Jérôme Bolte](https://scholar.google.com/citations?user=Re1SrTkAAAAJ) and [Alexandre d’Aspremont](https://www.di.ens.fr/~aspremon/))  
+*Remotely* (PhD advisors: [Jérôme Bolte](https://scholar.google.com/citations?user=Re1SrTkAAAAJ) and [Alexandre d’Aspremont](https://www.di.ens.fr/~aspremon/))  
 Now: Assistant professor at Télécom Paris.
 
 * Computer-Aided Analyses of Entropic-Smooth Minimization Methods
