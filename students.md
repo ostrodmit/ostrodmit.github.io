@@ -69,7 +69,7 @@ Joining the University of Michigan in Fall ’27 as a tenure-track assistant pro
 {: #past-junior-collaborators}
 
 __[Cameron Khanpour](https://khanpour.com/)__ and __[Daniel Turizo](https://scholar.google.com/citations?user=oo5uNwgAAAAJ)__  
-*Georgia Tech* (PhD advisor: [Dan Molzahn](https://molzahn.github.io/))  
+*Georgia Tech, 2025–26* (PhD advisor: [Dan Molzahn](https://molzahn.github.io/))  
 I advised Cameron and Daniel on one math project each. Daniel worked on hard-threshold pseudo-self-concordant barriers. I also serve on Cameron’s dissertation committee.  
 Now: Cameron is a PhD candidate at Georgia Tech and Daniel is an engineer at SimpleRose.
 
@@ -81,9 +81,9 @@ __Michael Zuo__
 *Georgia Tech, Summer ’24* (REU student)
 
 __[Guanghui Wang](https://guanghui-wang-gatech.github.io/)__  
-*Georgia Tech* (PhD advisors: [Jacob Abernethy](https://jakeabernethy.github.io/) and [Vidya Muthukumar](https://vmuthukumar.ece.gatech.edu/))  
+*Georgia Tech, Fall ’23–Spring ’24* (PhD advisors: [Jacob Abernethy](https://jakeabernethy.github.io/) and [Vidya Muthukumar](https://vmuthukumar.ece.gatech.edu/))  
 __[Zihao Hu](https://zihaohu.github.io/)__  
-*Georgia Tech* (PhD advisor: [Jacob Abernethy](https://jakeabernethy.github.io/))  
+*Georgia Tech, Fall ’23* (PhD advisor: [Jacob Abernethy](https://jakeabernethy.github.io/))  
 We studied online portfolio selection in Fall ’23. Guanghui and I continued in Spring ’24.  
 Now: Guanghui is a PhD student at Georgia Tech and Zihao is a research assistant professor at HKUST.
 
@@ -93,7 +93,7 @@ I mentored Jiayang on the peak amplitude conjecture.
 Now: XPeng.
 
 __[Rémi Jézéquel](https://dblp.org/pid/236/5813.html)__  
-*Remotely* (PhD advisors: [Pierre Gaillard](https://pierre-gaillard.github.io/) and [Alessandro Rudi](https://www.di.ens.fr/~rudi/))  
+*Inria Paris, 2021–22* (remotely; PhD advisors: [Pierre Gaillard](https://pierre-gaillard.github.io/) and [Alessandro Rudi](https://www.di.ens.fr/~rudi/))  
 Now: Research scientist at Capital Fund Management.
 
 * Efficient and Near-Optimal Online Portfolio Selection
@@ -101,21 +101,21 @@ Now: Research scientist at Capital Fund Management.
   [[arXiv]](https://arxiv.org/abs/2209.13932)
 
 __[Babak Barazandeh](https://sites.google.com/view/babak-barazandeh)__  
-*USC* (PhD advisor: [Meisam Razaviyayn](https://meisamr.github.io/))  
+*USC, 2020–21* (PhD advisor: [Meisam Razaviyayn](https://meisamr.github.io/))  
 Now: Staff machine learning engineer at Cribl.
 
 * Nonconvex-Nonconcave Min-Max Optimization with a Small Maximization Domain
   [[arXiv]](https://arxiv.org/abs/2110.03950)
 
 __[Radu-Alexandru Dragomir](https://radualexandrudragomir.github.io/)__  
-*Remotely* (PhD advisors: [Jérôme Bolte](https://scholar.google.com/citations?user=Re1SrTkAAAAJ) and [Alexandre d’Aspremont](https://www.di.ens.fr/~aspremon/))  
+*Inria Paris, 2020–21* (remotely; PhD advisors: [Jérôme Bolte](https://scholar.google.com/citations?user=Re1SrTkAAAAJ) and [Alexandre d’Aspremont](https://www.di.ens.fr/~aspremon/))  
 Now: Assistant professor at Télécom Paris.
 
 * Computer-Aided Analyses of Entropic-Smooth Minimization Methods
   [[PhD thesis, Chapter 5]](https://radualexandrudragomir.github.io/papers/thesis_dragomir.pdf#page=86)
 
 __[Andrew Lowy](https://sites.google.com/view/andrewlowy/home)__  
-*USC* (PhD advisor: [Meisam Razaviyayn](https://meisamr.github.io/))  
+*USC, 2019–20* (PhD advisor: [Meisam Razaviyayn](https://meisamr.github.io/))  
 Now: Tenure-track faculty member at CISPA.
 
 * Efficient Search of First-Order Nash Equilibria in Nonconvex-Concave Smooth Min-Max Problems
@@ -123,7 +123,7 @@ Now: Tenure-track faculty member at CISPA.
   [[arXiv]](https://arxiv.org/abs/2002.07919)
 
 __[Ulysse Marteau-Ferey](https://www.di.ens.fr/ulysse.marteau/)__  
-*Inria Paris* (PhD advisors: [Francis Bach](https://www.di.ens.fr/~fbach/) and [Alessandro Rudi](https://www.di.ens.fr/~rudi/))  
+*Inria Paris, 2018–19* (PhD advisors: [Francis Bach](https://www.di.ens.fr/~fbach/) and [Alessandro Rudi](https://www.di.ens.fr/~rudi/))  
 Now: Google DeepMind, Paris.
 
 * Beyond Least-Squares: Fast Rates for Regularized Empirical Risk Minimization through Self-Concordance
@@ -132,7 +132,7 @@ Now: Google DeepMind, Paris.
   [[video]](https://www.youtube.com/watch?v=e4TOyguMWnw)
 
 __[Dmitry Babichev](https://flykiller.github.io/about/)__  
-*Inria Paris* (PhD advisor: [Francis Bach](https://www.di.ens.fr/~fbach/))  
+*Inria Paris, 2018–19* (PhD advisor: [Francis Bach](https://www.di.ens.fr/~fbach/))  
 Now: Lead researcher in machine learning at Huawei.
 
 * Efficient Primal-Dual Algorithms for Large-Scale Multiclass Classification
