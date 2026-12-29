@@ -40,6 +40,7 @@ Jacob M. Aguirre, Dmitrii M. Ostrovskii
 __Efficient Network Reconfiguration by Randomized Switching__  
 Samuel Talkington, Dmitrii M. Ostrovskii, Daniel K. Molzahn  
 [[arXiv]](https://arxiv.org/abs/2510.24458)
+[[visuals]](https://samueltalkington.com/research/rand_switch/)
 
 
 __Amplitude Maximization in Stable Systems, Schur Positivity, and Some Conjectures on Polynomial Interpolation__  

@@ -41,6 +41,7 @@ Sam is now a postdoctoral fellow at Harvard. In Fall ’27, he will join the Uni
   [[slides]](https://samueltalkington.com/talks/Concentration_PowerUp_2026.pdf)
 * Efficient Network Reconfiguration by Randomized Switching
   [[arXiv]](https://arxiv.org/abs/2510.24458)
+  [[visuals]](https://samueltalkington.com/research/rand_switch/)
 
 ## Past junior collaborators ##
 
