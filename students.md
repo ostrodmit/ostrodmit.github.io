@@ -84,7 +84,7 @@ __[Guanghui Wang](https://guanghui-wang-gatech.github.io/)__
 __[Zihao Hu](https://zihaohu.github.io/)__  
 *Georgia Tech, Fall ’23* (PhD advisor: [Jacob Abernethy](https://jakeabernethy.github.io/))  
 We studied online portfolio selection in Fall ’23. Guanghui and I continued in Spring ’24.  
-Now: Guanghui is a PhD student at Georgia Tech and Zihao is a research assistant professor at HKUST.
+Now: Guanghui is a PhD student at Georgia Tech. Zihao is a research assistant professor at HKUST.
 
 __[Jiayang Wang](https://scholar.google.com/citations?user=0t8F7lsAAAAJ)__  
 *USC, Spring ’23* (PhD advisor: [Justin Haldar](https://mr.usc.edu/))  
