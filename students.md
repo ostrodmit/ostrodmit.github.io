@@ -25,7 +25,7 @@ Since Spring ’26 (with [Matthew Hale](https://corelab.ece.gatech.edu/people/))
   [[slides]](assets/slides/asadollahi-universal-design.pdf)
   [[demos]](https://ehsanasadollahi.com/#publications)
 
-__Vinayak Dutta__  
+__[Vinayak Dutta](https://www.linkedin.com/in/vinayak-dutta/)__  
 Since Fall ’25
 
 * Sharp Reverse Hadamard Inequalities for Hankel Moment Matrices _(TBA)_
