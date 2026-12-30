@@ -22,7 +22,7 @@ permalink: /students
 {: #students}
 
 __[Jacob M. Aguirre](https://www.jacobaguirre.com/)__  
-*Georgia Tech, since Fall ’25* (with [Renato Monteiro](https://sites.gatech.edu/renato-monteiro/) and [Anton Kleywegt](https://sites.gatech.edu/anton-kleywegt/))
+*Georgia Tech, since Fall ’25* (with [Anton Kleywegt](https://sites.gatech.edu/anton-kleywegt/) and [Renato Monteiro](https://sites.gatech.edu/renato-monteiro/))
 
 * Optimal Acceleration under Logarithmic-Barrier Smoothness _(TBA)_
 * Robust D-Optimal Design for Generalized Linear Models: Convex-Concave Structure and Efficient Algorithms
@@ -53,7 +53,7 @@ __[Dmitry Pasechnyuk-Vilensky](https://scholar.google.com/citations?user=yUfa6X8
 __[Samuel Talkington](https://samueltalkington.com/)__  
 *Georgia Tech, Spring ’25–Summer ’26* (informally; PhD advisor: [Dan Molzahn](https://molzahn.github.io/))  
 <span style="letter-spacing: -.012em">I advised Sam on randomized switching and Frank-Wolfe, and served on his dissertation committee.</span>  
-Now: Postdoc at Harvard with [Le Xie](https://xielab.seas.harvard.edu/le-xie/). Fall ’27: Tenure-track Asst. Prof., University of Michigan.
+Now: Postdoc at Harvard with [Le Xie](https://xielab.seas.harvard.edu/le-xie/). <span style="letter-spacing: -.012em">Since Fall ’27: Tenure-track Asst. Prof., University of Michigan.</span>
 
 * Efficient Network Reconfiguration by Randomized Switching
   [[arXiv]](https://arxiv.org/abs/2510.24458)
